@@ -47,13 +47,36 @@ These instructions will help you install a copy of CityWat and run our example c
 CityWat has been developed using Python 3.7.4. 
 This is most easily installed with Anaconda by following instructions at: https://docs.anaconda.com/anaconda/install/.
 
-The following Python modules are required: 
+The following Python modules are required:
  - numpy
  - pandas
  - tqdm
  - matplotlib
- 
-If using Anaconda these can be installed by adding the channel 'conda-forge' (see https://docs.anaconda.com/anaconda/navigator/tutorials/manage-channels/ for adding channels), then adding each module (see https://docs.anaconda.com/anaconda/user-guide/tasks/install-packages/).
+ - climada
+
+You can install the full dependency set with pip:
+
+```
+pip install -r requirements.txt
+```
+
+If you prefer managing dependencies with Anaconda, add the channel 'conda-forge' (see https://docs.anaconda.com/anaconda/navigator/tutorials/manage-channels/ for adding channels), then install the packages, for example:
+
+```
+conda install -c conda-forge numpy pandas tqdm matplotlib climada
+```
+
+Alternatively, you can install CLIMADA on its own to add it to an existing environment:
+
+```
+pip install climada
+```
+
+or
+
+```
+conda install -c conda-forge climada
+```
 
 CityWat has been tested using Python 2.7.15 and 3.8.3. ``from __future__ import division`` will need to be added to the top of each script if using Python 2.7.X.
 
